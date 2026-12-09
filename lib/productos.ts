@@ -562,7 +562,7 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     slug: "linea-tripack-pepino-europeo",
-    nombre: "Línea tripack para pepino europeo — 2 máquinas Ferba con su curva distribuidora",
+    nombre: "Línea tripack para pepino europeo — dos tripacks Ferba con sus curvas",
     categoria: "Líneas de empaque usadas",
     imagen: "/productos/tripack-1.jpg",
     galeria: [
@@ -579,10 +579,10 @@ export const PRODUCTOS: Producto[] = [
     paraQuien:
       "Empaques de pepino europeo a los que el supermercado les pide la presentación de tres piezas y hoy la arman a mano o la mandan maquilar.",
     beneficio:
-      "Envuelve el pepino de tres en tres en película y la encoge con calor, con su curva que reparte el producto a las dos máquinas. Se va completa: con sus compresores, sus mesas giratorias y sus bandas curvas.",
+      "Envuelve el pepino de tres en tres en película y la encoge con calor. Son dos tripacks, cada uno con su curva que le va dando el producto, y se van completos: con sus compresores, su mesa giratoria y sus bandas curvas.",
     caracteristicas: [
-      "Marca Ferba, equipos de 2016 con su placa de datos a la vista",
-      "Curva distribuidora que reparte el producto a las dos máquinas",
+      "Dos tripacks marca Ferba, de 2016, con su placa de datos a la vista",
+      "Son dos tripacks, cada uno con su curva que lo alimenta",
       "Se va completa: compresores, mesas giratorias y bandas curvas",
     ],
     frutas: ["pepino"],
@@ -595,8 +595,8 @@ export const PRODUCTOS: Producto[] = [
     facilidades:
       "Se vende la línea completa de emplayado tripack. No incluye instalación ni flete.",
     fichaTecnica: [
-      { etiqueta: "Qué se lleva", valor: "Banda manual de acomodo de producto · 1 curva distribuidora para 2 máquinas · 2 máquinas Ferba de emplayado y encogido · sus compresores · las mesas giratorias · las bandas curvas" },
-      { etiqueta: "Las dos máquinas", valor: "Ferba FP6000, 3.1 kW, 14 A · Ferba T450, 8 kW, 21 A. Las dos fabricadas en 2016 y con el mismo número de serie: se compraron juntas" },
+      { etiqueta: "Qué se lleva", valor: "Dos tripacks completos, cada uno con su curva que le va dando el producto · banda manual de acomodo · sus compresores · mesa giratoria · las bandas curvas" },
+      { etiqueta: "Los equipos", valor: "Marca Ferba, de 2016. Las placas que se ven en las fotos son de una FP6000 (3.1 kW, 14 A) y una T450 (8 kW, 21 A), las dos con el mismo número de serie: se compraron juntas" },
       { etiqueta: "Fabricante", valor: "Ferba Tecnología Agroindustrial, Culiacán, Sinaloa" },
       { etiqueta: "Para qué sirve", valor: "Arma la presentación de tres pepinos envueltos en película y encogidos con calor, que es la que pide el supermercado" },
       { etiqueta: "Lo que no incluye", valor: "Instalación, flete y maniobras" },
