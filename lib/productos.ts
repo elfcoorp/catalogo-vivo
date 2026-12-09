@@ -306,55 +306,6 @@ export const PRODUCTOS: Producto[] = [
       "Se venden como están y se pueden ver antes de comprar. Pregunte lo que quiera y le mandamos foto de lo que pida. Como no traen motor, no se prenden en la bodega: lo que sí revisamos frente a usted es que los rodillos giren y las ligas estén completas.",
   },
   {
-    slug: "clasificadora-meganics-2x18",
-    nombre: "Clasificadora Meganics en inoxidable — 2 líneas x 18 salidas",
-    categoria: "Líneas de empaque usadas",
-    imagen: "/productos/meganics-2x18-4.jpg",
-    plano: "/planos/meganics-2x18-plano.png",
-    galeria: [
-      "/productos/meganics-2x18-2.jpg",
-      "/productos/meganics-2x18-3.jpg",
-      "/productos/meganics-2x18-1.jpg",
-    ],
-    paraQuien:
-      "Empaques de tomate bola o saladette del Bajío o de la zona de Culiacán que quieren clasificadora electrónica de rodillos en inoxidable, con cámaras, instalada y corriendo, sin pagar precio de nueva.",
-    beneficio:
-      "Se vende el corazón de la línea: singulador de bandas en V, clasificadora electrónica de 2 líneas x 18 salidas con cámaras inteligentes y pantalla táctil, y la banda de retorno, todo con estructura en acero inoxidable. Clasifica por diámetro y color, a 12 frutos por segundo por línea. Y a diferencia de otras del catálogo, ésta va con la instalación mecánica y eléctrica incluida.",
-    caracteristicas: [
-      "Marca Meganics · 2 líneas x 18 salidas · paso 3¾\"",
-      "Estructura inoxidable · cámaras · pantalla táctil",
-      "Instalación mecánica y eléctrica incluida (Bajío o Culiacán)",
-    ],
-    frutas: ["tomate"],
-    clasificaPor: ["diametro", "color"],
-    tipoCopita: "rodillo-clip",
-    estatus: "disponible",
-    marcaFabricante: "Meganics",
-    zona: "Sinaloa",
-    videoYoutube: [
-      "https://youtube.com/shorts/c-dvKtBhnZY", // corriendo con tomate (14-oct-2026)
-      "https://youtube.com/shorts/kA3yeo5ZDRw",
-    ],
-    resumenTarjeta: "Instalación incluida",
-    nombreCorto: "Clasificadora · 2 líneas x 18 salidas",
-    precio: "Precio a consultar",
-    facilidades:
-      "Incluye instalación mecánica y eléctrica si el empaque está en la zona del Bajío o de Culiacán. No incluye flete. Pago de contado antes de embarque.",
-    fichaTecnica: [
-      { etiqueta: "Qué se vende", valor: "Singulador de bandas en V, clasificadora electrónica de 2 líneas x 18 salidas y banda de retorno. Estructura atornillada en acero inoxidable; transmisión en acero negro (cadenas, catarinas, flechas y chumaceras)" },
-      { etiqueta: "Para qué fruta", valor: "Tomate bola y tomate saladette" },
-      { etiqueta: "Clasifica por", valor: "Diámetro y color, con cámaras inteligentes de alta gama. Interfaz en pantalla táctil industrial para trabajo continuo" },
-      { etiqueta: "Paso y salidas", valor: "Rodillos negros paso 3¾\" (95.25 mm) · 2 líneas x 18 salidas a cada 22½\", alternadas: caídas a los dos lados" },
-      { etiqueta: "Velocidad", valor: "12 frutos por segundo por línea · 69,120 frutos por hora al 80 % de llenado" },
-      { etiqueta: "Medidas de la clasificadora", valor: "13.1 m de largo x 91.4 cm de ancho x 1.5 m de alto" },
-      { etiqueta: "Singulador", valor: "2 líneas, 91.4 cm de ancho x 2.1 m de largo, bandas de PVC sanitario blanco, motor montado en flecha" },
-      { etiqueta: "Banda de retorno", valor: "Estructura atornillada en inoxidable, banda sanitaria de PVC blanco" },
-      { etiqueta: "Instalación", valor: "Mecánica y eléctrica, incluida en el precio, en zona del Bajío o Culiacán" },
-    ],
-    garantia:
-      "Los datos son los del técnico que la atiende. Antes de que usted la compre, la vemos trabajando juntos y le decimos cómo está de verdad. Se entrega instalada y corriendo.",
-  },
-  {
     slug: "clasificadora-6-lineas",
     nombre: "Clasificadora 6 líneas x 12 salidas (mango, chile morrón, aguacate, cebolla)",
     categoria: "Líneas de empaque usadas",
@@ -510,6 +461,51 @@ export const PRODUCTOS: Producto[] = [
     garantia: "Se puede ver antes de decidir. Trabajamos con contrato firmado: anticipo antes de iniciar la carga y el resto antes de que la máquina salga.",
   },
   {
+    slug: "clasificadora-ciu-4x21-tomate",
+    nombre: "Clasificadora CIU para tomate — 4 líneas x 21 salidas, con su singulador y su caseta",
+    categoria: "Líneas de empaque usadas",
+    imagen: "/productos/ciu-4x21-1.jpg",
+    galeria: [
+      "/productos/ciu-4x21-2.jpg",
+      "/productos/ciu-4x21-3.jpg",
+      "/productos/ciu-4x21-clips.jpg",
+      "/productos/ciu-4x21-singulador.jpg",
+      "/productos/ciu-4x21-singulador-2.jpg",
+      "/productos/ciu-4x21-caseta.jpg",
+      "/productos/ciu-4x21-tolva.jpg",
+    ],
+    paraQuien:
+      "Empacadoras de tomate que clasifican a mano, o con una línea que ya se les quedó chica, y quieren pasar a cuatro líneas de clasificación automática sin pagar precio de nueva.",
+    beneficio:
+      "Clasificadora computarizada CIU de 4 líneas por 21 salidas, con su singulador de bandas en \"V\" y su caseta de control. Clip de 3¾\", que es la medida del tomate: entra a trabajar con lo que usted ya empaca.",
+    caracteristicas: [
+      "4 líneas x 21 salidas, con clip de 3¾\"",
+      "Va con su singulador de bandas en \"V\" y su caseta de control",
+      "Con sus tolvas de recepción, para las bajadas alternadas y las de espejo",
+    ],
+    frutas: ["tomate"],
+    tipoCopita: "rodillo-clip",
+    pasoCopita: "Clip 3¾\"",
+    estatus: "disponible",
+    marcaFabricante: "CIU",
+    resumenTarjeta: "25.6 m de largo, con singulador y caseta",
+    nombreCorto: "Clasificadora CIU · 4 líneas x 21 salidas",
+    zona: "Sinaloa",
+    precio: "Precio a consultar",
+    facilidades:
+      "Se vende la clasificadora, el singulador, la caseta de control y las tolvas de recepción. No incluye instalación ni flete.",
+    fichaTecnica: [
+      { etiqueta: "Qué se lleva", valor: "Clasificadora computarizada de 4 líneas x 21 salidas · singulador de bandas en \"V\" de 4 líneas · caseta de control · tolvas de recepción" },
+      { etiqueta: "Medidas", valor: "25,675 mm de largo por 4,875 mm de ancho, según el plano de ELFCO (clasificadora, singulador y caseta)" },
+      { etiqueta: "Copita", valor: "Clip de 3¾\", la medida del tomate" },
+      { etiqueta: "Las salidas", valor: "Las primeras van alternadas —una a la izquierda y la siguiente a la derecha— y las de más adelante van en espejo. Por eso lleva dos tipos de tolva de recepción, una para cada forma" },
+      { etiqueta: "Plano", valor: "ELFCO tiene el layout en planta y alturas. Se manda cuando el cliente ya va en serio" },
+      { etiqueta: "Estado", valor: "Máquina usada, de años. Antes de dar precio en firme, ELFCO le está pidiendo al dueño video de verificación: las cámaras vistas en la pantalla y la prueba de solenoides. Se puede ver en persona" },
+      { etiqueta: "El resto de la línea", valor: "El dueño también vende los demás equipos de la línea. ELFCO está ofreciendo la clasificadora y el singulador; si le interesa la línea completa, pregúntenos" },
+    ],
+    garantia: "Se vende tal como está, vista por el comprador. Trabajamos con contrato firmado: anticipo antes de iniciar la carga y el resto antes de que la máquina salga.",
+  },
+  {
     slug: "linea-aweta-pepino-europeo",
     nombre: "Línea Aweta para pepino europeo — seleccionadora de 12 salidas y 2 emplayadoras",
     categoria: "Líneas de empaque usadas",
@@ -542,7 +538,7 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "Aweta",
     resumenTarjeta: "Clasifica con cámaras Aweta Vision",
     nombreCorto: "Línea Aweta · pepino europeo",
-    zona: "Noroeste de México",
+    zona: "Sinaloa",
     precio: "$150,000 USD",
     facilidades:
       "Se vende la seleccionadora con sus bancos y su singulador, las dos emplayadoras y la banda de merma. No incluye instalación ni flete.",
@@ -579,7 +575,7 @@ export const PRODUCTOS: Producto[] = [
     paraQuien:
       "Empaques de pepino europeo a los que el supermercado les pide la presentación de tres piezas y hoy la arman a mano o la mandan maquilar.",
     beneficio:
-      "Envuelve el pepino de tres en tres en película y la encoge con calor. Son dos tripacks, cada uno con su curva que le va dando el producto, y se van completos: con sus compresores, su mesa giratoria y sus bandas curvas.",
+      "Envuelve el pepino de tres en tres en película y la encoge con calor. Son dos tripacks, cada uno con su curva que le va dando el producto, y se van completos: con sus compresores, sus dos mesas giratorias y sus bandas curvas.",
     caracteristicas: [
       "Dos tripacks marca Ferba, de 2016, con su placa de datos a la vista",
       "Son dos tripacks, cada uno con su curva que lo alimenta",
@@ -590,12 +586,12 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "Ferba",
     resumenTarjeta: "Se va con sus compresores y mesas giratorias",
     nombreCorto: "Línea tripack · pepino europeo",
-    zona: "Noroeste de México",
+    zona: "Sinaloa",
     precio: "$55,000 USD",
     facilidades:
       "Se vende la línea completa de emplayado tripack. No incluye instalación ni flete.",
     fichaTecnica: [
-      { etiqueta: "Qué se lleva", valor: "Dos tripacks completos, cada uno con su curva que le va dando el producto · banda manual de acomodo · sus compresores · mesa giratoria · las bandas curvas" },
+      { etiqueta: "Qué se lleva", valor: "Dos tripacks completos, cada uno con su curva que le va dando el producto y su mesa giratoria · banda manual de acomodo · sus compresores · las bandas curvas" },
       { etiqueta: "Los equipos", valor: "Marca Ferba, de 2016. Las placas que se ven en las fotos son de una FP6000 (3.1 kW, 14 A) y una T450 (8 kW, 21 A), las dos con el mismo número de serie: se compraron juntas" },
       { etiqueta: "Fabricante", valor: "Ferba Tecnología Agroindustrial, Culiacán, Sinaloa" },
       { etiqueta: "Para qué sirve", valor: "Arma la presentación de tres pepinos envueltos en película y encogidos con calor, que es la que pide el supermercado" },
