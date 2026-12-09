@@ -465,6 +465,7 @@ export const PRODUCTOS: Producto[] = [
     nombre: "Clasificadora CIU para tomate — 4 líneas x 21 salidas, con su singulador y su caseta",
     categoria: "Líneas de empaque usadas",
     imagen: "/productos/ciu-4x21-1.jpg",
+    plano: "/planos/ciu-4x21-plano.png",
     galeria: [
       "/productos/ciu-4x21-2.jpg",
       "/productos/ciu-4x21-3.jpg",
@@ -498,7 +499,7 @@ export const PRODUCTOS: Producto[] = [
       { etiqueta: "Qué se lleva", valor: "Clasificadora computarizada de 4 líneas x 21 salidas · singulador de bandas en \"V\" de 4 líneas · caseta de control · tolvas de recepción" },
       { etiqueta: "Medidas", valor: "25,675 mm de largo por 4,875 mm de ancho, según el plano de ELFCO (clasificadora, singulador y caseta)" },
       { etiqueta: "Copita", valor: "Clip de 3¾\", la medida del tomate" },
-      { etiqueta: "Las salidas", valor: "Las primeras van alternadas —una a la izquierda y la siguiente a la derecha— y las de más adelante van en espejo. Por eso lleva dos tipos de tolva de recepción, una para cada forma" },
+      { etiqueta: "Las salidas", valor: "No todas bajan igual: unas van alternadas —una a la izquierda y la siguiente a la derecha— y otras van en espejo. Por eso lleva dos tipos de tolva de recepción, una para cada forma" },
       { etiqueta: "Plano", valor: "ELFCO tiene el layout en planta y alturas. Se manda cuando el cliente ya va en serio" },
       { etiqueta: "Estado", valor: "Máquina usada, de años. Antes de dar precio en firme, ELFCO le está pidiendo al dueño video de verificación: las cámaras vistas en la pantalla y la prueba de solenoides. Se puede ver en persona" },
       { etiqueta: "El resto de la línea", valor: "El dueño también vende los demás equipos de la línea. ELFCO está ofreciendo la clasificadora y el singulador; si le interesa la línea completa, pregúntenos" },
@@ -510,6 +511,7 @@ export const PRODUCTOS: Producto[] = [
     nombre: "Línea Aweta para pepino europeo — seleccionadora de 12 salidas y 2 emplayadoras",
     categoria: "Líneas de empaque usadas",
     imagen: "/productos/aweta-linea-1.jpg",
+    plano: "/planos/linea-aweta-pepino-plano.png",
     galeria: [
       "/productos/aweta-vision.jpg",
       "/productos/aweta-salidas.jpg",
