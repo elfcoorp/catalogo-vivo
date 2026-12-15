@@ -558,9 +558,10 @@ export const PRODUCTOS: Producto[] = [
   },
   {
     slug: "clasificadora-ciu-2-lineas-tomate",
-    nombre: "Clasificadora CIU para tomate — 2 líneas, con su singulador",
+    nombre: "Clasificadora CIU para tomate — 2 líneas por 19 salidas, con su singulador",
     categoria: "Líneas de empaque usadas",
     imagen: "/productos/ciu-2l-1.jpg",
+    plano: "/planos/ciu-2x19-plano.png",
     galeria: [
       "/productos/ciu-2l-2.jpg",
       "/productos/ciu-2l-3.jpg",
@@ -575,9 +576,10 @@ export const PRODUCTOS: Producto[] = [
     beneficio:
       "Clasificadora CIU de dos líneas con su singulador, de clip 3¾\", la medida del tomate. Todas las salidas bajan hacia el mismo lado, así que los bancos de llenado quedan de un solo lado del pasillo y el personal no se cruza.",
     caracteristicas: [
-      "2 líneas con clip de 3¾\", para tomate",
+      "2 líneas por 19 salidas, clip de 3¾\", para tomate",
       "Todas las salidas bajan hacia un solo lado",
-      "Va con su singulador",
+      "Va con su singulador de bandas en \"V\" de 2 líneas",
+      "21 m de largo con el singulador, 1.50 m de ancho",
     ],
     frutas: ["tomate"],
     tipoCopita: "rodillo-clip",
@@ -594,7 +596,9 @@ export const PRODUCTOS: Producto[] = [
       { etiqueta: "Qué se lleva", valor: "Clasificadora de 2 líneas con su singulador" },
       { etiqueta: "Copita", valor: "Clip de 3¾\", la medida del tomate" },
       { etiqueta: "Las salidas", valor: "Todas bajan hacia el mismo lado, no alternadas. Eso deja todos los bancos de llenado de un solo lado del pasillo" },
-      { etiqueta: "Cuántas salidas", valor: "Por confirmar. ELFCO está levantando el plano de esta máquina; en cuanto esté, se publica aquí" },
+      { etiqueta: "Cuántas salidas", valor: "19 salidas, separadas a 30\" una de otra" },
+      { etiqueta: "Medidas", valor: "21.01 m de largo la clasificadora con su singulador, y 24.02 m contando las tolvas de salida. 1.50 m de ancho. La flecha queda a 1.22 m del piso" },
+      { etiqueta: "Las tolvas de salida", valor: "Una tolva de recepción de 0.60 m por cada una de las 19 salidas" },
       { etiqueta: "Estado", valor: "Máquina usada, de años. Antes de dar precio en firme, ELFCO le está pidiendo al dueño video de verificación: las cámaras vistas en la pantalla y la prueba de solenoides. Se puede ver en persona" },
       { etiqueta: "El resto de la línea", valor: "El dueño también vende los demás equipos de la línea, y una clasificadora CIU más grande, de 4 líneas por 21 salidas. Pregúntenos" },
       { etiqueta: "Lo que no incluye", valor: "Instalación, flete y maniobras" },
