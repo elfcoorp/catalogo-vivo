@@ -43,7 +43,7 @@ export const PRODUCTOS: Producto[] = [
     pasoCopita: "Rodillo 1¼\"",
     zona: "Noroeste de México",
     verificada: true,
-    precio: "$2,400,000 MXN + IVA",
+    precio: "Precio a consultar",
     facilidades: "Pago de contado antes de embarque. No incluye instalación.",
     bono: "Te conectamos con técnico especializado para instalación.",
     destacado: true,
