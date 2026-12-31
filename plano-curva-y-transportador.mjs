@@ -23,7 +23,7 @@ const cotaV = (x, y1, y2, label) => L(x, y1, x, y2, 1, azul) + L(x - 7, y1, x + 
 const etiquetaVista = (x, y, t) => T(x, y, t, 18, "start", 700, azul, 'font-style="italic"') + L(x + 200, y - 6, x + 520, y - 6, 8, "#e3e7ee");
 const cabecera = (titulo, sub) => `<rect x="0" y="0" width="${W}" height="150" fill="${suave}"/>` + L(60, 150, W - 60, 150, 2, azul)
   + T(60, 70, titulo, 46, "start", 700, azul, 'font-style="italic"') + T(60, 118, sub, 24, "start", 400, gr, 'font-style="italic"') + T(W - 60, 70, "elfco", 40, "end", 700, "#1B5E20") + T(W - 60, 100, "maquinaria usada y verificada", 15, "end", 400, gr);
-const pie = () => `<rect x="0" y="${H - 70}" width="${W}" height="70" fill="${azul}"/>` + T(60, H - 28, "catalogo-vivo-kappa.vercel.app", 22, "start", 700, "#fff") + T(W - 60, H - 28, "WhatsApp +52 622 145 3333 · Ciudad Obregón · Guaymas, Sonora", 18, "end", 400, "#fff")
+const pie = () => `<rect x="0" y="${H - 70}" width="${W}" height="70" fill="${azul}"/>` + T(60, H - 28, "catalogo-vivo-kappa.vercel.app", 22, "start", 700, "#fff") + T(W - 60, H - 28, "WhatsApp +52 622 145 3333", 18, "end", 400, "#fff") /* sin ciudades: Eduardo pidió quitar los lugares del catálogo (1-ene-2027) */
   + T(W - 60, H - 84, "Dibujo de ELFCO. Medidas en milímetros. Las marcadas aprox. se confirman en sitio.", 13, "end", 400, gr);
 /* tabla técnica estilo ficha */
 const tabla = (x, y, filas, ancho = 760) => { let g = ""; filas.forEach(([k, v], i) => { const yy = y + i * 44; g += `<rect x="${x}" y="${yy}" width="${ancho}" height="38" fill="${i % 2 ? "#fff" : "#eef1f6"}"/>` + T(x + 14, yy + 26, k, 17, "start", 700, azul) + T(x + 300, yy + 26, v, 17, "start"); }); return g; };
