@@ -41,7 +41,6 @@ export const PRODUCTOS: Producto[] = [
     resumenTarjeta: "Capacidad 450 kg/línea/hora",
     nombreCorto: "Calibrador · 4 líneas x 12 salidas",
     pasoCopita: "Rodillo 1¼\"",
-    zona: "Noroeste de México",
     verificada: true,
     precio: "Precio a consultar",
     facilidades: "Pago de contado antes de embarque. No incluye instalación.",
@@ -101,7 +100,6 @@ export const PRODUCTOS: Producto[] = [
     pasoCopita: "4 salidas 1ª + 4 de 2ª calidad · Inoxidable",
     videoYoutube: "https://youtu.be/TctLsLShK0A",
     verificada: true,
-    zona: "Noroeste de México",
     /* ⚠️ SIN PRECIO A PROPÓSITO. El 25 de septiembre de 2026 se puso en
        $4,500,000 y ese mismo día Eduardo lo quitó: la máquina es de un
        tercero y la exclusividad es de palabra, sin firmar. Con el precio
@@ -148,18 +146,17 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "Ferba",
     resumenTarjeta: "Juego completo de respaldo · listo para emergencia",
     nombreCorto: "Visión y control Ferba · 4 x 18",
-    zona: "Noroeste de México",
     precio: "Precio a consultar",
     facilidades:
       "Se vende el juego completo. Cuéntenos qué línea tienen y qué necesitan resolver, y le damos precio.",
     fichaTecnica: [
       { etiqueta: "Qué se lleva", valor: "La computadora completa · DOS cámaras Cognex con su soporte · el encoder Höhner · los cables. Todo junto — no se venden piezas por separado" },
-      { etiqueta: "De qué máquina salió", valor: "Clasificadora Ferba de 4 líneas x 18 salidas de tomate. El gabinete trae su etiqueta de origen: 15017 · FCDG4x18 (tomate) · Ferba, Desarrollos Tecnificados, Magdalena de Kino, Sonora" },
+      { etiqueta: "De qué máquina salió", valor: "Clasificadora Ferba de 4 líneas x 18 salidas de tomate. El gabinete trae su etiqueta de origen: 15017 · FCDG4x18 (tomate) · Ferba, Desarrollos Tecnificados" },
       { etiqueta: "Las cámaras", valor: "Cognex Corporation, tipo 821-0036-1R Rev D, a 24 V y 800 mA, con conexión de red. Es el cabezal que usan las In-Sight 5100C y 5400C — la C es de color, que es lo que clasifica fruta" },
       { etiqueta: "Por qué importa que sean éstas", valor: "Cognex YA DESCONTINUÓ este cabezal: de fábrica ya no se consigue. Quien tenga una línea con estas cámaras y se le caiga una, no la puede comprar nueva — la tiene que buscar usada" },
       { etiqueta: "El encoder", valor: "Höhner, el que sincroniza las cámaras con el movimiento de la banda" },
       { etiqueta: "Cómo se entrega", valor: "Tal como salió de la línea, con su computadora. El soporte y lo que toque de licencia del programa se ve directo con Ferba: nosotros vendemos el equipo" },
-      { etiqueta: "Dónde está", valor: "En la oficina de ELFCO, bajo techo. Se puede ver y revisar antes de comprar" },
+      { etiqueta: "Estado", valor: "Bajo techo. Se puede ver y revisar antes de comprar" },
     ],
     garantia:
       "Se vende como está y se puede ver antes. Pregunte lo que quiera — modelos, números de serie, qué trae por dentro — y le mandamos foto de lo que pida. Lo que le decimos con seguridad es de dónde salió: de una línea Ferba 4 x 18 de tomate que estaba trabajando.",
@@ -197,7 +194,6 @@ export const PRODUCTOS: Producto[] = [
     tipoCopita: "rodillo-clip",
     estatus: "disponible",
     marcaFabricante: "CIU",
-    zona: "Yucatán",
     videoYoutube: [
       "https://youtube.com/shorts/A0jlSgtlcp0", // clasificando tomate
       "https://youtube.com/shorts/zlGHfejb2us", // clasificando aguacate
@@ -224,7 +220,7 @@ export const PRODUCTOS: Producto[] = [
          Va en la ficha porque es de lo primero que pregunta el comprador —si le
          cabe en su nave— y hasta hoy no estaba por ningún lado. */
       { etiqueta: "Espacio que ocupa", valor: "14.06 m de largo x 6.83 m de ancho, en forma de L. En el plano viene el acomodo completo con la caseta de control" },
-      { etiqueta: "Dónde está", valor: "Yucatán, bajo techo, armada. Se puede ver trabajando" },
+      { etiqueta: "Estado", valor: "Bajo techo y armada. Se puede ver trabajando" },
     ],
     garantia:
       "Antes de que te la lleves, la encendemos frente a ti: prendemos y probamos cada función para que la veas trabajar. Se vende como está — puede faltarle un detalle menor (un tornillo, una lámina, o como vaya pintada), nunca algo que afecte su funcionamiento. Tú decides viéndola encendida. No se entrega instalada, salvo que contrates la instalación aparte. Trabajamos con contrato firmado: se cubre un anticipo antes de iniciar la carga, y el resto se liquida antes de que la máquina salga del empaque.",
@@ -335,7 +331,6 @@ export const PRODUCTOS: Producto[] = [
     pasoCopita: "Charola 7½\"",
     videoYoutube: "https://youtube.com/shorts/n_vXUN2YyXk",
     verificada: true,
-    zona: "Noroeste de México",
     precio: "$1,500,000 MXN + IVA",
     facilidades: "Con facilidades de pago: se acuerda un anticipo y el resto antes de que la máquina salga. Sin instalación.",
     bono: "Incluye caseta de vigilancia y, de regalo, el descanicador de tubos ajustable que le saca la galleta al morrón — se entrega tal como está, armarlo y ponerlo a andar corre por cuenta del comprador. Nada más hay uno, y se va con la primera máquina que se venda.",
@@ -386,7 +381,6 @@ export const PRODUCTOS: Producto[] = [
     nombreCorto: "Calibrador · 4 líneas x 12 salidas",
     pasoCopita: "Rodillo 4½\" (con peso)",
     verificada: true,
-    zona: "Noroeste de México",
     precio: "$3,500,000 MXN + IVA",
     facilidades: "Pago de contado antes de embarque. No incluye instalación.",
     fichaTecnica: [
@@ -446,7 +440,6 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "CIU",
     resumenTarjeta: "La línea entera, de la volteadora a la curva",
     nombreCorto: "Línea saladette 2×13",
-    zona: "Coahuila",
     precio: "Precio a consultar",
     facilidades:
       "Se puede llevar la línea completa, o nada más el singulador con la clasificadora. No incluye instalación ni flete.",
@@ -542,7 +535,6 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "CIU",
     resumenTarjeta: "25.6 m de largo, con singulador y caseta",
     nombreCorto: "Clasificadora CIU · 4 líneas x 21 salidas",
-    zona: "Sinaloa",
     precio: "Precio a consultar",
     facilidades:
       "Se vende la clasificadora, el singulador, la caseta de control y las tolvas de recepción. No incluye instalación ni flete.",
@@ -589,7 +581,6 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "CIU",
     resumenTarjeta: "Las salidas, todas hacia un solo lado",
     nombreCorto: "Clasificadora CIU · 2 líneas",
-    zona: "Sinaloa",
     precio: "Precio a consultar",
     facilidades:
       "Se vende la clasificadora con su singulador. No incluye instalación ni flete.",
@@ -640,7 +631,6 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "Aweta",
     resumenTarjeta: "Clasifica con cámaras Aweta Vision",
     nombreCorto: "Línea Aweta · pepino europeo",
-    zona: "Sinaloa",
     precio: "$150,000 USD",
     facilidades:
       "Se vende la seleccionadora con sus bancos y su singulador, las dos emplayadoras y la banda de merma. No incluye instalación ni flete.",
@@ -688,14 +678,13 @@ export const PRODUCTOS: Producto[] = [
     marcaFabricante: "Ferba",
     resumenTarjeta: "Se va con sus compresores y mesas giratorias",
     nombreCorto: "Línea tripack · pepino europeo",
-    zona: "Sinaloa",
     precio: "$55,000 USD",
     facilidades:
       "Se vende la línea completa de emplayado tripack. No incluye instalación ni flete.",
     fichaTecnica: [
       { etiqueta: "Qué se lleva", valor: "Dos tripacks completos, cada uno con su curva que le va dando el producto y su mesa giratoria · banda manual de acomodo · sus compresores · las bandas curvas" },
       { etiqueta: "Los equipos", valor: "Marca Ferba, de 2016. Las placas que se ven en las fotos son de una FP6000 (3.1 kW, 14 A) y una T450 (8 kW, 21 A), las dos con el mismo número de serie: se compraron juntas" },
-      { etiqueta: "Fabricante", valor: "Ferba Tecnología Agroindustrial, Culiacán, Sinaloa" },
+      { etiqueta: "Fabricante", valor: "Ferba Tecnología Agroindustrial" },
       { etiqueta: "Para qué sirve", valor: "Arma la presentación de tres pepinos envueltos en película y encogidos con calor, que es la que pide el supermercado" },
       { etiqueta: "Lo que no incluye", valor: "Instalación, flete y maniobras" },
       { etiqueta: "Estado", valor: "Se puede ver antes de decidir. La capacidad por hora está por confirmar: el dueño no ha entregado factura ni ficha del fabricante" },
@@ -728,7 +717,6 @@ export const PRODUCTOS: Producto[] = [
     resumenTarjeta: "Criba de rodillos Kerian · funcionando",
     nombreCorto: "Criba Kerian X72",
     videoYoutube: "https://youtu.be/vK5I0eCme7M",
-    zona: "Noroeste de México",
     precio: "Precio a consultar",
     facilidades: "No incluye instalación ni flete. Se puede ver funcionando.",
     fichaTecnica: [
@@ -768,7 +756,6 @@ export const PRODUCTOS: Producto[] = [
     resumenTarjeta: "Todo en acero inoxidable",
     nombreCorto: "Volteadora de bins",
     videoYoutube: "https://youtube.com/shorts/GTJHDDYohWo",
-    zona: "Noroeste de México",
     precio: "Precio a consultar",
     fichaTecnica: [
       { etiqueta: "Marca", valor: "Rochin" },
@@ -854,7 +841,6 @@ export const PRODUCTOS: Producto[] = [
     pasoCopita: "Clip 3¾\"",
     videoYoutube: "https://youtube.com/shorts/QSAoBBOE6hY",
     verificada: true,
-    zona: "Noroeste de México",
     precio: "$4,500,000 MXN + IVA",
     facilidades: "Pago de contado antes de embarque. No incluye instalación.",
     fichaTecnica: [

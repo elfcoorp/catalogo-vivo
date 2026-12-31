@@ -112,8 +112,9 @@ export interface Producto {
   estatus?: "disponible" | "apartada";
   /** Marca del fabricante (CIU, Idepro, Rochin…), visible como etiqueta en la tarjeta. Opcional. */
   marcaFabricante?: string;
-  /** Zona general de ubicación (nunca ciudad ni domicilio exacto). Opcional. */
-  zona?: string;
+  /* Aquí iba "zona" (dónde está la máquina). Eduardo pidió quitar del catálogo
+     los lugares de las máquinas el 1-ene-2027: no se vuelve a poner. El lugar de
+     cada máquina se guarda en el ERP, no aquí. */
   /** URL de YouTube (shorts o normal) con el video de la máquina funcionando. Puede ser una o varias: la primera es la que sale primero en la galería. Opcional. */
   videoYoutube?: string | string[];
   /**

@@ -310,7 +310,6 @@ function Pantalla({
           <div className="mb-1 flex flex-wrap items-center gap-2 text-xs">
             {producto.marcaFabricante && <span className="rounded-full bg-white/15 px-2 py-0.5">{producto.marcaFabricante}</span>}
             {producto.estatus === "apartada" && <span className="rounded-full bg-amber-500/80 px-2 py-0.5">Apartada</span>}
-            {producto.zona && <span className="text-white/70">{producto.zona}</span>}
             {slide.totalDeVideos > 1 && <span className="text-white/70">video {slide.numeroDeVideo} de {slide.totalDeVideos}</span>}
           </div>
           <h2 className="font-display text-2xl font-semibold leading-tight sm:text-3xl">{producto.nombreCorto ?? producto.nombre}</h2>

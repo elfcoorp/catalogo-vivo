@@ -85,11 +85,10 @@ export function FichaProductoContenido({ producto: productoOriginal, relacionado
             )}
           </div>
 
-          {producto.zona && (
-            <p className="flex items-center gap-1.5 text-sm text-ink-soft">
-              <Icon name="lucide:map-pin" size={15} /> {producto.zona} · {t("fleteNota")}
-            </p>
-          )}
+          {/* Sin el lugar de la máquina (Eduardo, 1-ene-2027). Queda sólo la nota del flete. */}
+          <p className="flex items-center gap-1.5 text-sm text-ink-soft">
+            <Icon name="lucide:truck" size={15} /> {t("fleteNota")}
+          </p>
 
           <div className="flex flex-wrap gap-3">
             {!modoTecnico && (
